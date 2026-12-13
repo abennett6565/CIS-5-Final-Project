@@ -53,34 +53,114 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
 
-The sample session below is only an illustration of format. Your program will differ.
-
 ```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
-
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
+This program randomly selects a number of expenses up to 5 for the user to input then asks for the relevant data for each expense. The input data is stored in an Expense struct. Once the expenses are filled out the user is presented with a menu of options to choose from. These options are to list all expenses in a formatted table, output the total expense for a category or output the total expense overall. The program can be exited via user input as well. The menus are each built within  do while loops to wait for a specific input from the user in order to exit. The two functions that output totals both iterate throguh the budget array using a for loop and a set of if else conditionals and sum up the relevant expenses before returning the total sum. The function that lists all of the expenses takes the expense to output via pointer and then derferences it within the function in order to access its member data for output. It uses left/right and setw for its table formatting The function for adding a new expense to the budget planner takes in the expense by reference so that it can have its data directly changed by the function.
 ```
 
-Example write-up:
-
 ```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+Input 5 expenses.
+Would you like to input expenses Y/N?
+y
+Select the appropriate category for the current expense: 
+1 for Bills
+Select the appropriate category for the current expense: 
+2 for Grocery
+Select the appropriate category for the current expense: 
+3 for Entertainment
+Select the appropriate category for the current expense: 
+4 for Saving
+5 to exit
+1
+How much was this expense? 100
+Select the appropriate category for the current expense: 
+1 for Bills
+Select the appropriate category for the current expense: 
+2 for Grocery
+Select the appropriate category for the current expense: 
+3 for Entertainment
+Select the appropriate category for the current expense: 
+4 for Saving
+5 to exit
+1
+How much was this expense? 500
+Select the appropriate category for the current expense: 
+1 for Bills
+Select the appropriate category for the current expense: 
+2 for Grocery
+Select the appropriate category for the current expense: 
+3 for Entertainment
+Select the appropriate category for the current expense: 
+4 for Saving
+5 to exit
+2
+How much was this expense? 250
+Select the appropriate category for the current expense: 
+1 for Bills
+Select the appropriate category for the current expense: 
+2 for Grocery
+Select the appropriate category for the current expense: 
+3 for Entertainment
+Select the appropriate category for the current expense: 
+4 for Saving
+5 to exit
+3
+How much was this expense? 300
+Select the appropriate category for the current expense: 
+1 for Bills
+Select the appropriate category for the current expense: 
+2 for Grocery
+Select the appropriate category for the current expense: 
+3 for Entertainment
+Select the appropriate category for the current expense: 
+4 for Saving
+5 to exit
+4
+How much was this expense? 400
+What would you like to do next?
+1 to list all expenses.
+2 to total the expenses for a category.
+3 to check overall expenses.
+4 to exit
+1
+Category        Amount
+Bills           100
+Bills           500
+Grocery         250
+Entertainment   300
+Saving          400
+What would you like to do next?
+1 to list all expenses.
+2 to total the expenses for a category.
+3 to check overall expenses.
+4 to exit
+2
+Select the category you want the total for
+1 for Bills
+2 for Grocery
+3 for Entertainment
+4 for Saving
+1
+600
+What would you like to do next?
+1 to list all expenses.
+2 to total the expenses for a category.
+3 to check overall expenses.
+4 to exit
+3
+1550
+What would you like to do next?
+1 to list all expenses.
+2 to total the expenses for a category.
+3 to check overall expenses.
+4 to exit
+4
 ```
 
 ## Demo Video
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** https://drive.google.com/file/d/1mBoeotdsLdrtYMnWGrGx1VHbVzx8GN0r/view?usp=sharing
 
 ## Submission
 
