@@ -160,7 +160,7 @@ What would you like to do next?
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** https://drive.google.com/file/d/1mBoeotdsLdrtYMnWGrGx1VHbVzx8GN0r/view?usp=sharing
+**Demo video link:** https://drive.google.com/file/d/1NlMY80kUrm_aL2PQcBcH3mkud5YUjMPS/view?usp=sharing
 
 ## Submission
 
